@@ -1,0 +1,340 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+a{
+  text-decoration: none;
+  color: #F2F2F2;
+}
+
+.hero-section{
+  position: relative;
+  background-image: url(slike/pexels-jovanvasiljevic-25003593\ 1.png);
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.container{
+  max-width: 1220px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgba(54, 65, 2, 0.2);
+  border-radius: 100px;
+}
+
+.nav-links ul{
+  display: flex;
+}
+
+.nav-links ul li{
+  list-style: none;
+  padding: 20px;
+}
+
+.nav-links ul li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 0;
+}
+
+.nav-links ul li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #8fa13f;
+  transition: width 0.3s ease;
+}
+
+.nav-links ul li a:hover::after {
+  width: 100%;
+}
+
+.hero-heading{
+  margin-top: 120px;
+  font-size: 72px;
+  color: #F2F2F2;
+  letter-spacing: 10px;
+}
+
+.hero-heading-span{
+  font-size: 36px;
+  letter-spacing: 60px;
+  font-weight: 200;
+  display: block;
+}
+
+.hero-heading-span-scnd{
+  padding-top: 40px;
+  padding-left: 420px;
+  font-weight: 600;
+}
+
+.box-wrapper{
+  display: flex;
+  align-items: stretch; 
+  justify-content: space-between;
+}
+
+.box{
+  width: 310px;
+  color: #F2F2F2;
+  background-color: rgba(130, 148, 46, 0.3);
+  position: relative;
+  padding-bottom: 24px;
+  border-radius: 20px;
+}
+
+.box-heading{
+  padding-left: 24px;
+}
+
+.box-paragraph{
+  padding-left: 24px;
+  padding-right: 44px;
+}
+
+.box-link{
+  padding-left: 24px;
+  font-weight: 600;
+  color: #F2F2F2;
+}
+
+.section-2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.section-2-wrapper{
+  display: flex;
+  justify-content: space-between;
+}
+
+.section-2-wrapper .img{
+  padding-right: 20px;
+}
+
+.section-2-wrapper .text-content{
+  padding-left: 20px;
+}
+
+.img {
+  position: relative;
+}
+
+.text-content {
+  position: relative;
+  padding-top: 0; 
+}
+
+.inner-text-content {
+  max-width: 500px;
+}
+
+.inner-text-content h3{
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 15px;
+  margin: 0;
+  padding-bottom: 32px;
+}
+
+.scale{
+  display: flex;
+  padding-top: 36px;
+}
+
+.scale p {
+  padding-left: 20px;
+}
+
+.line-top{
+  padding-bottom: 40px;
+}
+
+.line-bottom{
+  padding-top: 40px;
+}
+
+section{
+  position: static;
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.line-top-bigger{
+  max-width: 1000px;
+  margin-bottom: 80px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.line-bottom-bigger{
+  max-width: 1000px;
+  margin-top: 80px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-container{
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.text-container h1{
+  font-size: 48px;
+  font-weight: 300;
+  margin: 0;
+  margin-bottom: 24px;
+}
+
+.text-container p{
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.image-box-1{
+  position: relative;
+  background-image: url(slike/pexels-mary-154780734-10610018\ 1.png);
+  width: 310px;
+  height: 310px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition: all 0.5s ease;
+}
+
+.image-box-1:hover{
+  width: 320px;
+  height: 320px;
+}
+
+.image-box-2{
+position: relative;
+  background-image: url(slike/pexels-nikola-kojevic-1608684723-30926016\ 1.png);
+  width: 310px;
+  height: 310px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition: all 0.5s ease;
+}
+
+.image-box-2:hover{
+  width: 320px;
+  height: 320px;
+}
+
+.image-box-3{
+position: relative;
+  background-image: url(slike/serbia-4299639_640\ 1.png);
+  width: 310px;
+  height: 310px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition: all 0.5s ease;
+}
+
+.image-box-3:hover{
+  width: 320px;
+  height: 320px;
+}
+
+.image-container{
+  display: flex;
+  justify-content: space-between;
+  color: #F2F2F2;
+}
+
+.image-box-position{
+  position: absolute;
+  bottom: 0%;
+  padding-left: 20px;
+}
+
+.image-container h4{
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.image-container p{
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.footer-line{
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+footer{
+  background: #82942E;
+  margin: 0;
+}
+
+.footer-1{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 72px;
+  padding-top: 102px;
+}
+.footer-links ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer-links ul li{
+  padding-right: 48px;
+}
+
+.footer-2{
+  margin-top: 36px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-terms ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer-terms ul li{
+  padding-right: 48px;
+}

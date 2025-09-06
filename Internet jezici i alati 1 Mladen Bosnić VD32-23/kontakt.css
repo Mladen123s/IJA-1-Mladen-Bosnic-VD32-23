@@ -1,0 +1,195 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+a{
+  text-decoration: none;
+  color: #F2F2F2;
+}
+
+h1{
+  color: #F2F2F2;
+  font-size: 48px;
+  letter-spacing: 10px;
+  font-weight: 300;
+  padding-bottom: 72px;
+  padding-top: 72px;
+}
+
+.hero-section{
+  position: relative;
+  background-image: url(slike/pexels-ramonkaphotography-33676372.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.container{
+  max-width: 1220px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgba(54, 65, 2, 0.2);
+  border-radius: 100px;
+}
+
+.nav-links ul{
+  display: flex;
+}
+
+.nav-links ul li{
+  list-style: none;
+  padding: 20px;
+}
+
+.nav-links ul li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 0;
+}
+
+.nav-links ul li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #8fa13f;
+  transition: width 0.3s ease;
+}
+
+.nav-links ul li a:hover::after {
+  width: 100%;
+}
+
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top-line{
+  max-width: 1000px;
+  margin-top: 72px;
+  margin-bottom: 72px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block ;
+}
+
+.bottom-line{
+  max-width: 1000px;
+  margin-top: 72px;
+  margin-bottom: 72px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.form-inner-container{
+  margin-bottom: 20px;
+}
+
+.email{
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+
+.textbox{
+  margin-bottom: 20px;
+  margin-top: 5px;
+  border: 1px #8fa13f solid;
+  width: 300px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+input{
+  border: 1px #8fa13f solid;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.form-btn{
+  padding: 8px 16px;
+  color: #000;
+  background-color: #fff;
+  border-radius: 10px;
+  border: 1px solid #8fa13f;
+  letter-spacing: 3px;
+  font-weight: 300;
+  transition: all 0.5s ease;
+}
+
+.form-btn:hover{
+  border-radius: 0px;
+  border: 1px solid #F2F2F2;
+  background: #8fa13f;
+  color: #F2F2F2;
+}
+
+.footer-line{
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+footer{
+  background: #82942E;
+  margin: 0;
+}
+
+.footer-1{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 72px;
+  padding-top: 102px;
+}
+.footer-links ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer-links ul li{
+  padding-right: 48px;
+}
+
+.footer-2{
+  margin-top: 36px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-terms ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer-terms ul li{
+  padding-right: 48px;
+}

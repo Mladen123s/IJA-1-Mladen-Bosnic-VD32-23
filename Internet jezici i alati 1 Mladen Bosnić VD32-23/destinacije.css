@@ -1,0 +1,174 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+a{
+  text-decoration: none;
+  color: #F2F2F2;
+}
+
+
+.hero-section{
+  position: relative;
+  background-image: url(slike/pexels-mg-photography-3532954-33702839.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.container{
+  max-width: 1220px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgba(54, 65, 2, 0.2);
+  border-radius: 100px;
+}
+
+.nav-links ul{
+  display: flex;
+}
+
+.nav-links ul li{
+  list-style: none;
+  padding: 20px;
+}
+
+.nav-links ul li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 0;
+}
+
+.nav-links ul li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #8fa13f;
+  transition: width 0.3s ease;
+}
+
+.nav-links ul li a:hover::after {
+  width: 100%;
+}
+
+.hero-heading{
+  margin-top: 72px;
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 15px;
+  color: #F2F2F2;
+}
+
+.hero-paragraph{
+  width: 560px;
+  color: #F2F2F2;
+  padding-bottom: 72px;
+  margin-bottom: 72px;
+}
+
+.top-line{
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  margin-bottom: 72px;
+}
+
+.bottom-line{
+  max-width: 1000px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  margin-top: 72px;
+  margin-bottom: 72px;
+}
+
+.destinacije-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-content{
+  padding-left: 20px;
+}
+
+.text-content h3{
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 5px;
+}
+
+.image-content{
+  padding-right: 20px;
+}
+
+.footer-line{
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+footer{
+  background: #82942E;
+  margin: 0;
+}
+
+.footer-1{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 72px;
+  padding-top: 102px;
+}
+.footer-links ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer-links ul li{
+  padding-right: 48px;
+}
+
+.footer-2{
+  margin-top: 36px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-terms ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer-terms ul li{
+  padding-right: 48px;
+}
